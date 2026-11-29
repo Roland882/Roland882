@@ -50,6 +50,16 @@ now    ──●  developer at MineZone
 
 <br>
 
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Roland882/Roland882/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Roland882/Roland882/output/github-snake.svg" />
+  <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/Roland882/Roland882/output/github-snake.svg" />
+</picture>
+
+<br>
+
 ## 📦 Some repos
 
 [![AxEnvoys-Addon](https://github-readme-stats.vercel.app/api/pin/?username=Roland882&repo=AxEnvoys-Addon&hide_border=true&bg_color=0b0c13&title_color=7c6cff&icon_color=2dd4bf&text_color=9aa1b4)](https://github.com/Roland882/AxEnvoys-Addon)
