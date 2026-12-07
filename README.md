@@ -28,7 +28,7 @@ public class Roland882 extends JavaPlugin {
 | | | |
 |:-:|---|:-:|
 | <img src="https://roland882.dev/images/minezone.png" width="44" /> | **[MineZone](https://minezone.hu)**<br><sub>Hungarian Minecraft server. I'm one of the developers.</sub> | `🟢 active` |
-| <img src="https://roland882.dev/images/rdevelopment.png" width="44" /> | **[RDevelopment-MC](https://rdevelopment.roland882.dev)**<br><sub>My plugin development project, built with friends.</sub> | `🟢 active` |
+| <img src="https://roland882.dev/images/rdevelopment.png" width="44" /> | **[RDevelopment-MC](https://rdevelopment.net)**<br><sub>My plugin development project, built with friends.</sub> | `🟢 active` |
 | 🧰 | **[Dev Toolkit](https://roland882.dev/tools)**<br><sub>plugin.yml generator, tick calculator, MOTD builder and more. Runs in your browser.</sub> | `🟢 active` |
 | <img src="https://roland882.dev/images/dungeontime.png" width="44" /> | **[DungeonTime](https://dungeontime.hu)**<br><sub>Client-based project by xGeryx. Mods only, no plugins.</sub> | `⏸️ paused` |
 
